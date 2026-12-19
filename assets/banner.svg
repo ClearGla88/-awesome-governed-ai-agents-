@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="awesome-governed-ai-agents banner">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="90%">
+      <stop offset="0%" stop-color="#0b1e33"/>
+      <stop offset="55%" stop-color="#070d1a"/>
+      <stop offset="100%" stop-color="#04070f"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="50%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <rect width="1200" height="400" fill="url(#grid)"/>
+  <ellipse cx="300" cy="120" rx="340" ry="180" fill="url(#glowCyan)"/>
+  <ellipse cx="920" cy="290" rx="360" ry="190" fill="url(#glowViolet)"/>
+
+  <!-- glass terminal card -->
+  <g>
+    <rect x="90" y="60" width="1020" height="280" rx="20" fill="url(#glass)" stroke="#7dd3fc" stroke-opacity="0.25" stroke-width="1.5"/>
+    <rect x="90" y="60" width="1020" height="280" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    <circle cx="130" cy="100" r="7" fill="#f87171" opacity="0.8"/>
+    <circle cx="156" cy="100" r="7" fill="#fbbf24" opacity="0.8"/>
+    <circle cx="182" cy="100" r="7" fill="#34d399" opacity="0.8"/>
+    <text x="215" y="107" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#94a3b8">policy-gate — governed execution</text>
+    <text x="130" y="165" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#67e8f9">$ governed-run --transcript agent.jsonl --policy policy.json</text>
+    <text x="130" y="205" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#34d399">[ALLOW] web_search</text>
+    <text x="130" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#f87171">[DENY ] shell_exec  — tool denied by policy</text>
+    <text x="130" y="275" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#f87171">[DENY ] file_write — prompt-injection marker detected</text>
+    <text x="130" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#94a3b8">10 actions: 5 allowed, 5 denied · audit → audit.jsonl</text>
+  </g>
+
+  <text x="600" y="52" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="17" letter-spacing="4" fill="#7dd3fc">AWESOME-GOVERNED-AI-AGENTS</text>
+  <text x="600" y="382" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#64748b">Open source · MIT · by ClearGlass Inc. — clearglassinc.com</text>
+</svg>
